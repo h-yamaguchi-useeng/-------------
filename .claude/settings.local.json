@@ -11,7 +11,8 @@
       "Bash(findstr:*)",
       "Bash(psql:*)",
       "Bash(dotnet add package:*)",
-      "Bash(dotnet run)"
+      "Bash(dotnet run)",
+      "Bash(PGPASSWORD=\"\" psql:*)"
     ]
   }
 }
