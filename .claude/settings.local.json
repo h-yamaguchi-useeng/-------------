@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\temp\\\\postgresql-17.2-1-windows-x64-binaries\\\\pgsql\\\\bin\\\\psql.exe\" -h 192.168.1.86 -p 5432 -U kwgt -d kwgt-db-v4 -c \"\\\\d sys_input_check\")",
+      "Bash(\"C:\\\\temp\\\\postgresql-17.2-1-windows-x64-binaries\\\\pgsql\\\\bin\\\\psql.exe\" -h 192.168.1.86 -p 5432 -U kwgt -d kwgt-db-v4 -c \"SELECT * FROM sys_input_check LIMIT 10\")",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet build:*)",
+      "Bash(taskkill:*)",
+      "Bash(start:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(psql:*)",
+      "Bash(dotnet add package:*)",
+      "Bash(dotnet run)"
+    ]
+  }
+}
